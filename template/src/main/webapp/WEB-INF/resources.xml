@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<resources>
+
+	<!-- TomEE-managed MySQL datasource; id must match jta-data-source in persistence.xml -->
+	<Resource id="MyDataSource" type="DataSource">
+		<!-- Modern Connector/J 8+/9.x driver class (note the .cj.) -->
+		JdbcDriver com.mysql.cj.jdbc.Driver
+		<!-- &amp; escapes the & between URL params -->
+		<!--change database name here! -->
+		JdbcUrl jdbc:mysql://localhost:3306/CourseWork?useUnicode=yes&amp;characterEncoding=UTF-8
+		UserName root
+		Password
+		<!-- Container manages transactions (matches JTA datasource in persistence.xml) -->
+		JtaManaged true
+	</Resource>
+</resources>

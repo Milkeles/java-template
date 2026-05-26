@@ -1,0 +1,16 @@
+target/
+*.class
+
+# Eclipse
+.settings/
+.project
+.classpath
+.factorypath
+bin/
+
+# IntelliJ (in case)
+.idea/
+*.iml
+
+# OS noise
+.DS_Store

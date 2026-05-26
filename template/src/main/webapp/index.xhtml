@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://xmlns.jcp.org/jsf/html"
+      xmlns:f="http://xmlns.jcp.org/jsf/core"
+      xmlns:ui="http://xmlns.jcp.org/jsf/facelets">
+<h:head>
+    <title>Page Title</title>
+</h:head>
+<h:body>
+    <!-- ===== JSF COMPONENT REFERENCE ===== -->
+
+    <!-- FORM: wraps all input; everything submittable must live inside it -->
+    <!--
+    <h:form>
+
+        TEXT INPUT bound to a bean property
+        <h:outputLabel value="Name"/>
+        <h:inputText value="#{myBean.name}"/>
+
+        PASSWORD INPUT
+        <h:inputSecret value="#{myBean.password}"/>
+
+        MULTILINE TEXT
+        <h:inputTextarea value="#{myBean.notes}" rows="4" cols="30"/>
+
+        CHECKBOX (boolean)
+        <h:selectBooleanCheckbox value="#{myBean.agree}"/>
+
+        DROPDOWN from a List; var/itemValue/itemLabel build each option
+        <h:selectOneMenu value="#{myBean.selectedId}">
+            <f:selectItems value="#{myBean.items}"
+                           var="i"
+                           itemValue="#{i.id}"
+                           itemLabel="#{i.name}"/>
+        </h:selectOneMenu>
+
+        DROPDOWN from a simple List<String>/enum
+        <h:selectOneMenu value="#{myBean.choice}">
+            <f:selectItems value="#{myBean.choices}"/>
+        </h:selectOneMenu>
+
+        RADIO BUTTONS
+        <h:selectOneRadio value="#{myBean.choice}">
+            <f:selectItems value="#{myBean.choices}"/>
+        </h:selectOneRadio>
+
+        MULTI-SELECT checkboxes
+        <h:selectManyCheckbox value="#{myBean.selected}">
+            <f:selectItems value="#{myBean.choices}"/>
+        </h:selectManyCheckbox>
+
+        BUTTON that calls a bean method; return value can drive navigation
+        <h:commandButton value="Submit" action="#{myBean.save}"/>
+
+        LINK that calls a bean method
+        <h:commandLink value="Delete" action="#{myBean.delete}"/>
+
+        VALIDATION MESSAGE for a single field (point id at the input's id)
+        <h:message for="nameField"/>
+
+        ALL messages on the page
+        <h:messages/>
+
+    </h:form>
+    -->
+
+    <!-- OUTPUT: display a bean value as text -->
+    <!-- <h:outputText value="#{myBean.someValue}"/> -->
+
+    <!-- CONDITIONAL rendering: only shows when the expression is true -->
+    <!-- <h:panelGroup rendered="#{myBean.hasResults}"> ... </h:panelGroup> -->
+
+    <!-- LOOP over a collection (Facelets tag) -->
+    <!--
+    <ui:repeat value="#{myBean.items}" var="item">
+        <h:outputText value="#{item.name}"/>
+    </ui:repeat>
+    -->
+
+    <!-- TABLE bound to a List; each column renders per row -->
+    <!--
+    <h:dataTable value="#{myBean.items}" var="item">
+        <h:column>
+            <f:facet name="header">Name</f:facet>
+            #{item.name}
+        </h:column>
+        <h:column>
+            <f:facet name="header">Price</f:facet>
+            #{item.price}
+        </h:column>
+    </h:dataTable>
+    -->
+
+    <!-- TEMPLATING: insert this page's content into a shared layout -->
+    <!-- <ui:composition template="/WEB-INF/templates/layout.xhtml"> ... </ui:composition> -->
+
+</h:body>
+</html>
